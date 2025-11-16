@@ -1,0 +1,143 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    background: radial-gradient(#080f0f, #000);
+    font-family: Arial, sans-serif;
+    color: #fff;
+    text-align: center;
+}
+* {
+    box-sizing: border-box;
+}
+.bg {
+    background: url('bg.jpg') center/cover no-repeat;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    opacity: 0.15;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.title {
+    margin-top: 40px;
+    font-size: 36px;
+}
+
+.open-popup {
+    background: linear-gradient(to right, #ff9472, #f2709c);
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    color: #fff;
+    margin-top: 20px;
+}
+
+.popup {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.65);
+}
+
+.popup.show {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.popup-box {
+    background: #fff;
+    color: #000;
+    width: 350px;
+    padding: 20px;
+    border-radius: 10px;
+    position: relative;
+}
+
+.close {
+    background: none;
+    border: none;
+    font-size: 26px;
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    cursor: pointer;
+}
+
+.tabs {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.tab {
+    flex: 1;
+    padding: 12px;
+    background: #f2709c;
+    border: none;
+    cursor: pointer;
+    color: #fff;
+}
+
+.tab.active {
+    background: #fff;
+    color: #000;
+}
+
+.forms {
+    width: 100%;
+}
+
+.form {
+    display: none;
+}
+
+.form.visible {
+    display: block;
+}
+
+.field {
+    position: relative;
+    margin: 20px 0;
+}
+
+.field input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 14px;
+}
+
+.field label {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    transition: 0.2s;
+    color: #777;
+    pointer-events: none;
+}
+
+.field input:focus + label,
+.field input:not(:placeholder-shown) + label {
+    top: -8px;
+    font-size: 11px;
+    color: #555;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(to right, #ff9472, #f2709c);
+    color: #fff;
+    cursor: pointer;
+}
